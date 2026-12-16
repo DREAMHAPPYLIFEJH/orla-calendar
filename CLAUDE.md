@@ -6,7 +6,7 @@
 - iPhone 16 기준 393×852pt 고정 (8pt 베젤, 다이내믹 아일랜드, 홈 인디케이터). 창이 작으면 `fit()`이 `zoom`으로 축소.
 - 어떤 화면에서든 베젤 목업으로 보여 줌 (폰에서 꽉 찬 화면 버전은 시험해 봤다가 사용자가 목업을 택해 뺌).
 - 주소 끝에 `#day`를 붙이면 Day 화면으로 시작 (`orla_calendar.html#day`).
-- 스크린샷: `screenshots/desktop.png`(Month), `screenshots/desktop_day.png`(Day), `screenshots/seasons.png`(계절 캐릭터 4종), `screenshots/mascot_busy.png`(열심히), `screenshots/mascot_rest.png`(쉬기), `screenshots/mascot_lap.png`(테두리 돌기 4컷), `screenshots/gauge_fire.png`(100% 불타는 게이지), `screenshots/confetti.png`(체크 폭죽).
+- 스크린샷: `screenshots/month.png`·`day.png`·`spring.png`·`summer.png`(폰만 자른 2배 화면, README 상단), `screenshots/seasons.png`(계절 캐릭터 4종), `screenshots/mascot_busy.png`(열심히), `screenshots/mascot_rest.png`(쉬기), `screenshots/mascot_lap.png`(테두리 돌기 4컷), `screenshots/gauge_fire.png`(100% 불타는 게이지), `screenshots/confetti.png`(체크 폭죽).
 - 상단 Day / Month 토글
   - Month: 달력 + 선택 날짜 TO-DO 목록
   - Day: 시간 타임라인(기본 08~22시, 일정·현재 시각에 맞춰 확장), 겹치는 일정은 옆으로 나란히, 오늘은 빨간 현재 시각 선
